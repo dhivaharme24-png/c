@@ -1,0 +1,32 @@
+#include <stdio.h>
+int a,b,c,d,total,avg;
+int main() {
+    printf("Enter the number a:");
+    scanf("%d",&a);
+    printf("Enter the number b:");
+    scanf("%d",&b);
+    printf("Enter the number c:");
+    scanf("%d",&c);
+    printf("Enter the number d:");
+    scanf("%d",&d);
+    printf("add:%d\n",a+b);
+    printf("sub:%d\n",c-d);
+    printf("mul:%d\n",d*c);
+    printf("div:%d\n",c/a);
+
+    return 0;
+}
+
+Out put:
+
+Enter the number a:2
+Enter the number b:3
+Enter the number c:3
+Enter the number d:3
+add:5
+sub:0
+mul:9
+div:1
+
+
+=== Code Execution Successful ===
